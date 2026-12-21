@@ -46,6 +46,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Proxies, routers and model switchers
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway written in Go and React that exposes OpenAI- and Anthropic-compatible APIs, with upstream key-pool failover and rate limits.
 - [Claude Code Router](https://github.com/musistudio/claude-code-router) - Local control plane that routes coding-agent requests to other providers, translating between the OpenAI, Anthropic Messages and Gemini formats.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Python SDK and proxy server that calls many LLM providers through an OpenAI-format API; the `enterprise` directory has its own licence.
 - [llama-swap](https://github.com/mostlygeek/llama-swap) - Proxy that starts and swaps local model servers on demand behind one OpenAI- and Anthropic-compatible endpoint.
